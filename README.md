@@ -4,6 +4,15 @@ Gatinho unicórnio de pixel art que vive na barra de tarefas do Windows e voa pe
 cabeção, chifre dourado, crina e rabo em tons pastel e asinhas de pena. Vomita arco-íris (o jato cai em
 arco e vira uma poça colorida com brilhinhos) e deixa um rastro de brilhos quando voa.
 
+E é meio motivacional: de vez em quando (ou clicando nele) solta uma frase sobre bater meta, cada uma
+com uma carinha:
+- "O SLA NÃO VAI BATER SOZINHO!" (patinha pro alto)
+- "ESSES ENTREGADORES..." (pata na cara)
+- "SHOPEE? O QUE É ISSO?" (se fazendo de bobo)
+- "BORA BATER A META DE DS!" (pulinho animado)
+- "SLA 100% OU NADA!" (chifre brilhando)
+- "META DE DS NÃO ESPERA!" (apontando pra você)
+
 Um arquivo só (`gato.exe`), sem GIF nem pasta junto. Windows 10/11 64 bits.
 
 ## Instalar (PowerShell)
